@@ -31,6 +31,7 @@ Texts that give a quick start into the topic.
 
 Surveys give a broad overview of a field and can allow you to quickly get insights into current trends and issues for future work.
 
+- [Weakly Supervised Learning for Facial Affective Behavior Analysis: A Review](https://doi.org/10.1109/TAFFC.2026.3677128), R. Gnana Praveen, Patrick Cardinal, and Eric Granger (IEEE Transactions on Affective Computing, 2026) [CV, Facial Behavior Analysis] A review of facial expression and action unit recognition and intensity estimation using coarse, sparse, noisy, and indirect annotations. [Open-access paper](https://arxiv.org/abs/2101.09858) · [Companion bibliography](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis)
 - [Image Classification with Deep Learning in the Presence of Noisy Labels: A Survey](https://arxiv.org/abs/1912.05170) (Arxiv, 2021) [CV] A survey on how to handle the errors in weakly supervised or other noisily labeled data for computer vision.
 - [A Survey on Recent Approaches for Natural Language Processing in Low-Resource Scenarios](https://aclanthology.org/2021.naacl-main.201/) (NAACL, 2021) [NLP] Section 4 covers both methods for weakly supervision in different NLP tasks as well as how to handly noisy labels.
 - [A Brief Survey of Relation Extraction Based on Distant Supervision](https://link.springer.com/chapter/10.1007/978-3-030-22744-9_23) (ICCS, 2019) [NLP, RE] A survey specifically on distant supervision for relation extraction.
